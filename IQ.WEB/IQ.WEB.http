@@ -1,0 +1,6 @@
+@IQ.WEB_HostAddress = http://localhost:5101
+
+GET {{IQ.WEB_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
